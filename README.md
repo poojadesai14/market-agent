@@ -21,20 +21,29 @@ The application retrieves market data using Yahoo Finance, calculates key indica
 
 ## Architecture
 
-User Query
-↓
-Market Agent
-↓
-Router
-┌────┼────┐
-↓    ↓    ↓
-Analyze Compare Summary
-↓      ↓      ↓
-Market Data + Indicators
-↓
-Ollama
-↓
-AI Commentary
+```text
+                User Query
+                     │
+                     ▼
+              Market Agent
+                     │
+                     ▼
+                  Router
+                     │
+      ┌──────────────┼──────────────┐
+      ▼              ▼              ▼
+   Analyze        Compare       Summary
+      │              │              │
+      └──────────────┼──────────────┘
+                     ▼
+      Market Data + Indicators
+                     │
+                     ▼
+                  Ollama
+                     │
+                     ▼
+             AI Commentary
+```
 
 ## Example Queries
 
@@ -110,3 +119,20 @@ This project was built to learn:
 ## Disclaimer
 
 This project is intended for educational purposes only and does not constitute financial advice.
+
+
+## Project Structure
+
+```text
+market-agent/
+├── src/
+│   ├── main.py
+│   ├── market_data.py
+│   ├── indicators.py
+│   ├── trend_analysis.py
+│   └── agents/
+│       └── market_agent.py
+├── requirements.txt
+├── README.md
+└── .gitignore
+```
