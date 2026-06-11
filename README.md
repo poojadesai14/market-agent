@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 python -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
@@ -43,3 +44,6 @@ Give me a market summary
 - Portfolio analysis
 - Function-calling agents
 - Multi-agent workflows
+=======
+# market-agent
+>>>>>>> adaf1f5faa5956c65da4a39b6f2fd5a76c933247
